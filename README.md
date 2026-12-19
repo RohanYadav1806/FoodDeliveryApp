@@ -8,19 +8,19 @@ The application also implements order cancellation, post-delivery issue reportin
 ## 📸 Application Screenshots
 
 ### Home Page
-![Flavour Fusion Homepage](docs\HomePage.png)
+![Flavour Fusion Homepage](docs/HomePage.png)
 
 ### Food Menu
 ![Food Menu](docs/menu.png)
 
 ### Restaurant Listings
-![Restaurant Listings](docs\Restaurants.png)
+![Restaurant Listings](docs/Restaurants.png)
 
 ### User Sign In
-![User Sign In](docs\CreateAccount.png)
+![User Sign In](docs/CreateAccount.png)
 
 ### User Registration
-![User Registration](docs\Register.png)
+![User Registration](docs/Register.png)
 
 ## ✨ Key Features
 
