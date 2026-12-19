@@ -1,0 +1,94 @@
+/* React frontend additions that complement the original Flavour Fusion design system. */
+button:disabled { opacity: .65; cursor: not-allowed; }
+.auth-method-tabs { margin-bottom: 18px; }
+.section-no-top { padding-top: 0 !important; }
+.centered-action { text-align: center; margin-top: 40px; }
+.centered-title { text-align: center; }
+.steps-section { background: var(--bg-secondary); }
+.muted-inline { color: var(--text-muted); }
+.food-placeholder-emoji { font-size: 3rem; }
+.food-card-image img { width: 100%; height: 100%; object-fit: cover; }
+.restaurant-banner img, .restaurant-logo img { width: 100%; height: 100%; object-fit: cover; }
+.restaurant-card .restaurant-status { position: static; display: inline-block; margin-bottom: 10px; }
+.modal-overlay { pointer-events: none; }
+.modal-overlay.active { pointer-events: auto; }
+.toast-container { pointer-events: none; }
+.toast { pointer-events: auto; }
+.nav-brand { cursor: pointer; }
+.category-card { color: inherit; font: inherit; }
+.trending-card { text-align: left; }
+.trending-card:focus-visible, .category-card:focus-visible { outline: 2px solid var(--accent-primary); outline-offset: 3px; }
+@media (max-width: 768px) {
+  .nav-links { display: flex; }
+  .nav-actions { position: relative; z-index: 1001; }
+  .hamburger { z-index: 1002; }
+  .cart-sidebar { width: min(420px, 100vw); }
+}
+
+.hamburger { background: transparent; }
+
+/* Direct-only ordering and explicit payment state. */
+.direct-order-section { background: var(--bg-secondary); }
+.offer-card { cursor: default; }
+.offer-card:hover { transform: none; box-shadow: none; }
+.direct-order-panel { display: flex; align-items: center; justify-content: space-between; gap: 24px; max-width: 900px; margin: 0 auto; padding: 28px 32px; border: 1px solid var(--border-color); border-radius: var(--radius-xl); background: var(--bg-card); }
+.direct-order-panel h3 { margin-bottom: 8px; font-size: 1.2rem; }
+.direct-order-panel p { color: var(--text-secondary); line-height: 1.6; }
+.cart-payment-info { margin-bottom: 14px; }
+.cart-payment-info h3 { margin-bottom: 8px; font-size: .9rem; }
+.cart-payment-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px; border: 1px solid var(--accent-primary); border-radius: var(--radius-md); background: var(--bg-card); }
+.cart-payment-card strong { display: block; font-size: .88rem; }
+.cart-payment-card p, .cart-payment-note, .cart-order-source { color: var(--text-muted); font-size: .76rem; line-height: 1.5; }
+.cart-payment-card p { margin-top: 3px; }
+.payment-availability { padding: 4px 8px; border-radius: 20px; background: rgba(52,211,153,.14); color: var(--success); font-size: .7rem; font-weight: 700; white-space: nowrap; }
+.cart-payment-note { margin-top: 8px; }
+.cart-order-source { margin-bottom: 14px; }
+.order-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+.order-payment { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: .8rem; color: var(--text-secondary); }
+.payment-status { padding: 3px 9px; border-radius: 20px; font-size: .7rem; font-weight: 700; }
+.payment-status.pending { background: rgba(251,191,36,.15); color: var(--warning); }
+.payment-status.paid { background: rgba(52,211,153,.15); color: var(--success); }
+.payment-status.unverified { background: rgba(251,146,60,.15); color: #f97316; }
+.payment-status.failed, .payment-status.refunded { background: rgba(248,113,113,.15); color: var(--danger); }
+.platform-badge.legacy { background: var(--text-muted); }
+.footer-note { display: block; color: var(--text-muted); font-size: .8rem; line-height: 1.5; margin-top: 6px; }
+@media (max-width: 640px) { .direct-order-panel { align-items: flex-start; flex-direction: column; padding: 22px; } .order-meta { align-items: flex-start; width: 100%; } }
+
+/* Order actions and the customer-support workflow. */
+.order-status.cancelled { background: rgba(248, 113, 113, .14); color: var(--danger); }
+.order-customer-name, .order-delivered-date { margin: 0 0 12px; color: var(--text-muted); font-size: .82rem; }
+.order-customer-actions, .admin-order-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border-color); }
+.order-customer-actions .order-dialog-note { flex-basis: 100%; margin: 0; }
+.order-request-summary { margin-top: 14px; padding: 14px 16px; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-secondary); }
+.order-request-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.order-request-summary > p { margin: 8px 0 0; color: var(--text-secondary); font-size: .86rem; line-height: 1.5; }
+.order-request-summary .order-request-details { color: var(--text-muted); }
+.order-request-summary .order-admin-note { color: var(--text-secondary); }
+.request-status { display: inline-flex; border-radius: 20px; padding: 4px 10px; background: rgba(251, 191, 36, .14); color: var(--warning); font-size: .72rem; font-weight: 700; }
+.request-status.approved { background: rgba(96, 165, 250, .14); color: var(--info); }
+.request-status.rejected { background: rgba(248, 113, 113, .14); color: var(--danger); }
+.request-status.resolved { background: rgba(52, 211, 153, .14); color: var(--success); }
+.order-action-modal.modal { max-width: 560px; }
+.order-action-modal .form-group select, .order-action-modal .form-group textarea,
+.admin-order-actions textarea, .admin-order-actions input {
+  width: 100%; padding: 11px 13px; background: var(--input-bg); border: 1px solid var(--border-color);
+  border-radius: var(--radius-md); color: var(--text-primary); font: inherit; resize: vertical;
+}
+.order-action-modal .form-group select:focus, .order-action-modal .form-group textarea:focus,
+.admin-order-actions textarea:focus, .admin-order-actions input:focus {
+  outline: none; border-color: var(--accent-primary); box-shadow: 0 0 0 3px rgba(255, 107, 53, .1);
+}
+.order-dialog-note { color: var(--text-muted); font-size: .78rem; line-height: 1.5; }
+.order-dialog-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.order-dialog-actions .btn { min-width: 120px; }
+.admin-order-actions { align-items: flex-start; }
+.admin-order-actions > textarea, .admin-order-actions > input, .admin-order-actions > .admin-note-label,
+.admin-order-actions > .order-dialog-actions, .admin-order-actions > .order-dialog-note { flex-basis: 100%; }
+.admin-order-actions .order-dialog-actions { margin-top: 0; }
+.admin-note-label { color: var(--text-secondary); font-size: .82rem; font-weight: 600; }
+@media (max-width: 640px) {
+  .order-action-modal.modal { padding: 28px 22px; }
+  .order-request-heading { align-items: flex-start; flex-direction: column; }
+  .order-dialog-actions { justify-content: stretch; }
+  .order-dialog-actions .btn { flex: 1; }
+}
